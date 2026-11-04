@@ -22,7 +22,9 @@
     "stage": "prototype",
     "links": {},
     "bullets": [
-      "Comments on a selected passage go to a coding agent, which edits the document in place."
+      "Keyboard-first workspace, also navigable by mouse, with directional pane focus.",
+      "Sends comments on a note passage to an agent, which edits the note.",
+      "Puts agent, note and terminal panes side by side in one workspace."
     ],
     "overview": "structmux is a keyboard-driven workspace that tiles terminals, AI agents, markdown notes, nushell and git views in one window. A background daemon keeps the state, so the desktop window can close and reopen without losing the session. Several daemons can also be linked into a fleet.",
     "highlights": [
@@ -62,7 +64,7 @@
       "github": "https://github.com/qtpi-bonding/gait"
     },
     "bullets": [
-      "Used as the subagent Claude Code delegates coding work to when building these projects."
+      "A Unix-style agent command-line tool that any coding agent can invoke as a subagent."
     ],
     "overview": "gait is a coding agent that works on a project from the command line, in an editor, or from a REPL. Each turn runs in a fresh process, and the conversation is rebuilt from a log saved on disk, so every session can be inspected and rewound. It works with many model providers, including local ones.",
     "highlights": [
@@ -128,7 +130,7 @@
     "id": "episutra",
     "title": "Episutra",
     "type": "project",
-    "description": "Local-first knowledge-graph notes app with hybrid RAG search, CRDT collaboration, E2EE sync, and your own agent.",
+    "description": "Local-first notes app with search by words or meaning, end-to-end encrypted sync, and your own agent.",
     "technologies": [
       "Rust",
       "Flutter",
@@ -145,7 +147,10 @@
     "status": "ongoing",
     "stage": "beta",
     "links": {},
-    "bullets": [],
+    "bullets": [
+      "Bring your own coding agent, run over a standard agent protocol.",
+      "Presents agent edits as tracked suggestions, accepted or rejected one at a time."
+    ],
     "overview": "Episutra is a notes app that keeps your notes on your own device and links them into a graph. You can search them, and ask an AI agent of your choice to read and work with them. Notes can be exported as plain markdown files.",
     "highlights": [
       "Search combines keyword matching with meaning-based matching, so you can find notes by exact words or by idea. Typing f: or s: at the start of a query limits it to one of the two.",
@@ -189,7 +194,10 @@
       "github": "https://github.com/qtpi-bonding-org/pocketcoder"
     },
     "bullets": [
-      "Builds the backend on PocketBase v0.40.1, used as a Go library rather than a standalone server."
+      "Sends agent permission requests to the phone as a push notification, answered from there.",
+      "Bring your own coding agent: choose among several, with a local model or an API key.",
+      "Builds the backend on PocketBase v0.40.1, used as a Go library rather than a standalone server.",
+      "Sets up a private coding-agent server from a phone, with no manual SSH."
     ],
     "overview": "PocketCoder is a mobile app for running an AI coding agent on a server you own. From your phone you set up the server, chat with the agent, and keep it running. The agent runs in containers on your own machine rather than on a third-party service.",
     "highlights": [
@@ -227,6 +235,7 @@
     "stage": "prototype",
     "links": {
       "live": "https://quanitya.com",
+      "demo": "https://web.quanitya.com/",
       "github": "https://github.com/qtpi-bonding-org/quanitya"
     },
     "bullets": [
