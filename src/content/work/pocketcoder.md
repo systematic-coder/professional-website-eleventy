@@ -9,7 +9,7 @@ status: "ongoing"
 featured: true
 youtube: "TiwKDhdW2x4"
 links:
-  github: "https://github.com/qtpi-bonding-org/pocketcoder"
+  github: "https://github.com/systematic-code-org/pocketcoder"
   live: "https://pocketcoder.org"
   external: "https://play.google.com/store/apps/details?id=org.pocketcoder.app"
 ---

@@ -9,6 +9,6 @@ status: "ongoing"
 featured: false
 youtube: "sydZho0sp_k"
 links:
-  github: "https://github.com/qtpi-bonding-org/quanitya-cloud"
+  github: "https://github.com/systematic-code-org/quanitya-cloud"
   live: "https://quanitya.com"
 ---

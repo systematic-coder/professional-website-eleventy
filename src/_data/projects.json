@@ -61,7 +61,7 @@
     "status": "ongoing",
     "stage": "released",
     "links": {
-      "github": "https://github.com/qtpi-bonding/gait"
+      "github": "https://github.com/systematic-coder/gait"
     },
     "bullets": [
       "A Unix-style agent command-line tool that any coding agent can invoke as a subagent."
@@ -103,8 +103,8 @@
     "status": "ongoing",
     "stage": "released",
     "links": {
-      "live": "https://qtpi-bonding.github.io/archeglyph/?gh=qtpi-bonding/archeglyph&path=examples/stack-managed.diag.json",
-      "github": "https://github.com/qtpi-bonding/archeglyph"
+      "live": "https://systematic-coder.github.io/archeglyph/?gh=systematic-coder/archeglyph&path=examples/stack-managed.diag.json",
+      "github": "https://github.com/systematic-coder/archeglyph"
     },
     "bullets": [
       "CI gives fork pull requests a read-only token and posts comments only on the repo's own pull requests.",
@@ -191,7 +191,7 @@
     "links": {
       "external": "https://play.google.com/store/apps/details?id=org.pocketcoder.app",
       "live": "https://pocketcoder.org/",
-      "github": "https://github.com/qtpi-bonding-org/pocketcoder"
+      "github": "https://github.com/systematic-code-org/pocketcoder"
     },
     "bullets": [
       "Sends agent permission requests to the phone as a push notification, answered from there.",
@@ -236,7 +236,7 @@
     "links": {
       "live": "https://quanitya.com",
       "demo": "https://web.quanitya.com/",
-      "github": "https://github.com/qtpi-bonding-org/quanitya"
+      "github": "https://github.com/systematic-code-org/quanitya"
     },
     "bullets": [
       "Builds the cloud and cloud admin servers on Serverpod 3.4.1.",
@@ -281,7 +281,7 @@
     "status": "paused",
     "stage": "prototype",
     "links": {
-      "github": "https://github.com/qtpi-bonding-org/achaean"
+      "github": "https://github.com/systematic-code-org/achaean"
     },
     "bullets": [
       "Defines an open protocol for identity, trust, communities and content, which the Achaean platform implements.",

@@ -10,6 +10,6 @@ featured: false
 youtube: "xNn0_AQlmOQ"
 youtubeAspect: "9 / 16"
 links:
-  github: "https://github.com/qtpi-bonding/"
+  github: "https://github.com/systematic-coder/"
   live: "https://qtpi.app"
 ---

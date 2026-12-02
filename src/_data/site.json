@@ -1,12 +1,12 @@
 {
   "title": "Gabriel Phun",
   "description": "PhD in computational chemistry, now a solo dev building tools for AI agents, and with them.",
-  "url": "https://qtpi-bonding.github.io",
+  "url": "https://systematic-coder.github.io",
   "baseUrl": "/professional-website-eleventy/",
   "github": {
-    "repository": "qtpi-bonding/professional-website-eleventy",
+    "repository": "systematic-coder/professional-website-eleventy",
     "pages": {
-      "url": "https://qtpi-bonding.github.io/professional-website-eleventy",
+      "url": "https://systematic-coder.github.io/professional-website-eleventy",
       "baseUrl": "/professional-website-eleventy/"
     }
   },
@@ -85,7 +85,7 @@
   },
   "social": {
     "linkedin": "https://linkedin.com/in/gabriel-phun-11093731b",
-    "github": "https://github.com/qtpi-bonding",
+    "github": "https://github.com/systematic-coder",
     "orcid": "https://orcid.org/0000-0002-1242-2759"
   },
   "resume": {

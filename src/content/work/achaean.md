@@ -8,5 +8,5 @@ year: 2026
 status: "ongoing"
 featured: false
 links:
-  github: "https://github.com/qtpi-bonding-org/achaean"
+  github: "https://github.com/systematic-code-org/achaean"
 ---
